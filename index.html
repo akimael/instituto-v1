@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Red Boys - Coloque seu texto aqui.">
+    <title>Instituto Red Boys</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="cabecalho">
+       <div class="logo">
+    <a href="#inicio">
+        <img src="img/logo-redboys.png" alt="Instituto Red Boys">
+    </a>
+</div>
+
+        <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false">
+            <span></span><span></span><span></span>
+        </button>
+
+        <nav class="navegacao" aria-label="Navegação principal">
+            <nav class="navegacao">
+    <ul>
+        <li><a href="#inicio">Início</a></li>
+        <li><a href="#sobre">Sobre Nós</a></li>
+        <li><a href="#participe">Participe</a></li>
+        <li><a href="#contato">Contato</a></li>
+
+        <li>
+            <a href="#parceiro" class="botao-parceiro">
+                Seja Parceiro
+            </a>
+        </li>
+
+    </ul>
+</nav>
+    </header>
+
+    <main>
+        <section id="inicio" class="banner" aria-label="Destaques">
+            <div class="carrossel">
+                <div class="slide ativo">
+                    <img src="img/banner-01.jpg" alt="Coloque a descrição da primeira foto aqui">
+                </div>
+                <div class="slide">
+                    <img src="img/banner-02.jpg" alt="Coloque a descrição da segunda foto aqui">
+                </div>
+                <div class="slide">
+                    <img src="img/banner-03.jpg" alt="Coloque a descrição da terceira foto aqui">
+                </div>
+                <div class="slide">
+                    <img src="img/banner-04.jpg" alt="Coloque a descrição da quarta foto aqui">
+                </div>
+                <img 
+                        src="img/logo-redboys.png" 
+                        alt="Instituto Red Boys"
+                        class="logo-carrossel"
+                                                >
+
+                <button class="seta anterior" type="button" aria-label="Imagem anterior">&#10094;</button>
+                <button class="seta proximo" type="button" aria-label="Próxima imagem">&#10095;</button>
+                <div class="indicadores" aria-label="Escolher imagem">
+                    <button class="ponto ativo" type="button" aria-label="Ir para imagem 1"></button>
+                    <button class="ponto" type="button" aria-label="Ir para imagem 2"></button>
+                    <button class="ponto" type="button" aria-label="Ir para imagem 3"></button>
+                    <button class="ponto" type="button" aria-label="Ir para imagem 4"></button>
+                </div>
+            </div>
+        </section>
+
+        <section id="sobre" class="sobre secao">
+            <div class="sobre-container container">
+                <div class="sobre-texto">
+                    <span class="sobre-subtitulo">SOBRE NÓS</span>
+                    <h2>O começo</h2>
+                    <p>O Instituto Red Boys nasce em 2024 através de um grupo de amigos, percussores no levante da Guarda Popular, Barra brava do Internacional.</p>
+                    <p>Atravessando as arquibancadas e cruzando a fronteira do campo de futebol com o tatame, o instituto leva como norte a disciplina, honra e respeito através do esporte.</p>
+                </div>
+                <div class="sobre-imagem imagem-placeholder">
+                    <img src="img/sobre-nos.jpg" alt="Coloque uma descrição para a foto da instituição">
+                </div>
+            </div>
+        </section>
+
+        <section id="participe" class="participe secao">
+            <div class="container">
+                <div class="secao-cabecalho centralizado">
+                    <span class="sobre-subtitulo claro">FAÇA PARTE</span>
+                    <h2>Coloque seu título aqui</h2>
+                    <p>Coloque seu texto aqui.</p>
+                </div>
+
+                <div class="atividades">
+                    <article class="atividade-card">
+                        <div class="atividade-icone" aria-hidden="true">♫</div>
+                        <h3>Coloque seu título aqui</h3>
+                        <p>Coloque seu texto aqui.</p>
+                    </article>
+                    <article class="atividade-card">
+                        <div class="atividade-icone" aria-hidden="true">✦</div>
+                        <h3>Coloque seu título aqui</h3>
+                        <p>Coloque seu texto aqui.</p>
+                    </article>
+                </div>
+
+                <div class="inscricao">
+                    <div>
+                        <span class="sobre-subtitulo">INSCRIÇÕES</span>
+                        <h3>Coloque seu título aqui</h3>
+                        <p>Coloque seu texto aqui.</p>
+                    </div>
+                    <a class="botao botao-branco" href="#formulario-inscricao">Inscreva-se nas aulas</a>
+                </div>
+
+                <form id="formulario-inscricao" class="formulario formulario-inscricao">
+                    <h3>Inscrição de aluno</h3>
+                    <p class="aviso-form">Preencha os campos abaixo. O envio ainda não está conectado a um sistema de recebimento.</p>
+                    <div class="form-grid">
+                        <label>Nome completo do aluno
+                            <input type="text" name="nome" placeholder="Coloque seu texto aqui" required>
+                        </label>
+                        <label>Data de nascimento
+                            <input type="date" name="nascimento" required>
+                        </label>
+                        <label>Nome do responsável
+                            <input type="text" name="responsavel" placeholder="Coloque seu texto aqui">
+                        </label>
+                        <label>Telefone para contato
+                            <input type="tel" name="telefone" placeholder="(00) 00000-0000" required>
+                        </label>
+                        <label class="campo-completo">Modalidade desejada
+                            <select name="modalidade" required>
+                                <option value="">Selecione uma modalidade</option>
+                                <option value="musica">Música</option>
+                                <option value="luta">Luta</option>
+                            </select>
+                        </label>
+                        <label class="campo-completo">Observações
+                            <textarea name="observacoes" rows="4" placeholder="Coloque seu texto aqui"></textarea>
+                        </label>
+                    </div>
+                    <button class="botao botao-vermelho" type="submit">Enviar inscrição</button>
+                    <p class="mensagem-form" role="status" aria-live="polite"></p>
+                </form>
+            </div>
+        </section>
+
+        <section id="parceiro" class="parceiro secao">
+            <div class="container parceiro-container">
+                <div>
+                    <span class="sobre-subtitulo">SEJA PARCEIRO</span>
+                    <h2>Coloque seu título aqui</h2>
+                    <p>Coloque seu texto aqui.</p>
+                    <a class="botao botao-vermelho" href="#contato">Entre em contato</a>
+                </div>
+                <div class="parceiro-imagem imagem-placeholder">
+                    <img src="img/parceiros.jpg" alt="Coloque uma descrição para a foto dos parceiros">
+                </div>
+            </div>
+        </section>
+
+        <section id="contato" class="contato secao">
+            <div class="container">
+                <div class="secao-cabecalho centralizado">
+                    <span class="sobre-subtitulo claro">FALE CONOSCO</span>
+                    <h2>Coloque seu título aqui</h2>
+                    <p>Coloque seu texto aqui.</p>
+                </div>
+                <div class="contato-conteudo">
+                    <div class="contato-item">
+                        <span>⌖</span>
+                        <h3>Endereço</h3>
+                        <p>Coloque seu texto aqui.</p>
+                    </div>
+                    <div class="contato-item">
+                        <span>☎</span>
+                        <h3>Telefone</h3>
+                        <p>Coloque seu texto aqui.</p>
+                    </div>
+                    <div class="contato-item">
+                        <span>✉</span>
+                        <h3>E-mail</h3>
+                        <p>Coloque seu texto aqui.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="rodape">
+        <div class="container rodape-container">
+            <a class="logo logo-rodape" href="#inicio">RED BOYS</a>
+            <p>Coloque seu texto aqui.</p>
+            <span>© <span id="ano"></span> Red Boys. Todos os direitos reservados.</span>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
